@@ -1,0 +1,20 @@
+{
+  "name": "玉湖有味老姜炒茶",
+  "short_name": "玉湖有味",
+  "description": "玉湖有味老姜炒茶品牌文化与产品信息展示网站",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2eadb",
+  "theme_color": "#243f33",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
+
